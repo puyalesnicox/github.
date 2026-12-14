@@ -28,3 +28,4 @@ Open `index.html` in a browser.
 1. Put `index.html` in a folder or GitHub repository.
 2. Import the repository at https://vercel.com/ and deploy it.
 3. Open the public deployment URL in a private/incognito browser window to verify access.
+Updating my portfolio website
