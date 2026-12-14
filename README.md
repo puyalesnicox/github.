@@ -4,11 +4,11 @@ A responsive one-page student portfolio made with HTML, CSS, and a little JavaSc
 
 ## Before submitting
 Open `index.html` and replace:
-- `Your Name` with your full name.
+- `Nico puyales` with your full name.
 - The About Me text with your real background and interests.
 - The three sample project cards with your actual class/practice/personal projects.
-- `your.email@example.com` with an email address you are comfortable sharing publicly.
-- `yourusername` with your GitHub username.
+- `oriasnico7@gmail.com` with an email address you are comfortable sharing publicly.
+- `puyalesnixox` with your GitHub username.
 
 Add screenshots of your real projects if your teacher requires them. The current project previews are design placeholders, not screenshots of completed projects.
 
